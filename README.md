@@ -1,13 +1,13 @@
 # Italian Programmer's Layout
 
 ## summary
-This is a keyboard that provides makes available tilde, backtick and other symbols, see the pictures.
+This is a keyboard that provides makes available tilde, backtick and other symbols, see the pictures.  
 
 
-I made this using [windows keyboard layout creation tool](https://download.microsoft.com/download/6/f/5/6f5ce43a-e892-4fd1-b9a6-1a0cbb64e6e2/MSKLC.exe)
+I made this using [windows keyboard layout creation tool](https://download.microsoft.com/download/6/f/5/6f5ce43a-e892-4fd1-b9a6-1a0cbb64e6e2/MSKLC.exe)  
 
-Here is a link to download [.Net Framework 3.5](http://download.microsoft.com/download/6/0/f/60fc5854-3cb8-4892-b6db-bd4f42510f28/dotnetfx35.exe) needed to use MSKLC
-
+Here is a link to download [.Net Framework 3.5](http://download.microsoft.com/download/6/0/f/60fc5854-3cb8-4892-b6db-bd4f42510f28/dotnetfx35.exe) needed to use MSKLC  
+  
 ## install
 clone the repo
 
@@ -25,30 +25,30 @@ Questo layout pensato per uso personale da un programmatore italiano, che talvol
 Si vedano gli altri tasti dalle immagini allegate
 immagini allegate
 
-' (tasto muto) si esegue con altgr + maiusc è '
-` si esegue con altgr + ' (altgr + maiusc + ì per la versione "tasto muto")
-~ si esegue con altgr + -
-÷ si esegue con altgr + 7 (simbolo divisione)
-× si esegue con altgr + 8 (simbolo moltiplicazione)
-• si esegue con altgr + . 
-± si esegue con altgr + '
-∑ si esegue con altgr + s
-Ø si esegue con altgr + d
+' (tasto muto) si esegue con altgr + maiusc è '  
+` si esegue con altgr + ' (altgr + maiusc + ì per la versione "tasto muto")  
+~ si esegue con altgr + -  
+÷ si esegue con altgr + 7 (simbolo divisione)  
+× si esegue con altgr + 8 (simbolo moltiplicazione)  
+• si esegue con altgr + .   
+± si esegue con altgr + '  
+∑ si esegue con altgr + s  
+Ø si esegue con altgr + d  
+  
+  
+À si esegue con altgr + maiusc + a  
+È si esegue con altgr + maiusc + e  
+Ì si esegue con altgr + maiusc + i  
+Ò si esegue con altgr + maiusc + o  
+Ù si esegue con altgr + maiusc + u  
+
+< e > sono stati resi disponibili con altgr + z e altgr + x (utile su alcune tastiere in cui il tasto <> è stato rimosso)  
+« e » sono stati resi disponibili con altgr + maiusc + z e altgr + maiusc + x  
+  
+∞ è reso disponibile con altgr + maiusc + 8  
+≉  è reso disponibile con altgr + maiusc + 0   
 
 
-À si esegue con altgr + maiusc + a
-È si esegue con altgr + maiusc + e
-Ì si esegue con altgr + maiusc + i
-Ò si esegue con altgr + maiusc + o
-Ù si esegue con altgr + maiusc + u
 
-< e > sono stati resi disponibili con altgr + z e altgr + x (utile su alcune tastiere in cui il tasto <> è stato rimosso)
-« e » sono stati resi disponibili con altgr + maiusc + z e altgr + maiusc + x
-
-∞ è reso disponibile con altgr + maiusc + 8
-≉  è reso disponibile con altgr + maiusc + 0 
-
-
-
-## installazione
+## installazione  
 Per l'installazione occorre clonare il repository e lanciare il file setup.exe con diritti di amministratore, quindi andare nelle preferenze di sistema, opzioni lingua e digitazione e selezionare il layout appena installato (tilde apicetto).
