@@ -48,7 +48,15 @@ immagini allegate
 ∞ è reso disponibile con altgr + maiusc + 8  
 ≉  è reso disponibile con altgr + maiusc + 0   
 
-
+## Immagini
+Base:  
+![Base](https://github.com/DavideDaSerra/Italian-Programmer-Layout/blob/TildeApicetto/Layout%20Pictures/TildeApicetto%20-%20Base.png?raw=true "Base")  
+Shift:  
+![Shift](https://github.com/DavideDaSerra/Italian-Programmer-Layout/blob/TildeApicetto/Layout%20Pictures/TildeApicetto%20-%20Shift.png?raw=true "Shift")  
+AltGr:  
+![AltGr](https://github.com/DavideDaSerra/Italian-Programmer-Layout/blob/TildeApicetto/Layout%20Pictures/TildeApicetto%20-%20AltGr.png?raw=true "Alt Gr")  
+Shift + AltGr:  
+![Altgr + Shift](https://github.com/DavideDaSerra/Italian-Programmer-Layout/blob/TildeApicetto/Layout%20Pictures/TildeApicetto%20-%20Shift%20+%20AltGr.png?raw=true "Shift + AltGr")  
 
 ## installazione  
 Per l'installazione occorre clonare il repository e lanciare il file setup.exe con diritti di amministratore, quindi andare nelle preferenze di sistema, opzioni lingua e digitazione e selezionare il layout appena installato (tilde apicetto).
