@@ -1,29 +1,54 @@
-# Italian Programmer's Layout - (with mute keys for writing uppercase stressed vowels)
+# Italian Programmer's Layout
 
 ## summary
-This is a keyboard that provides dead keys for accent marks and makes available tilde under alt-gr + "ù" and backtick under altgr + "0", mute keys are under control + ' for acute accent marks and control + 0 for accent marks stroke. Dead keys are useful to make uppercase stressed letters like À (control + 0, then A).
+This is a keyboard that provides makes available tilde, backtick and other symbols, see the pictures.
 
-I also added some symbols under alt-gr+letters for greek letters αβ©δ€φγ, quote marks «» under altgr + "," and "." ± under altgr + "-"
 
-I made this using windows keyboard layout creation tool
+I made this using [windows keyboard layout creation tool](https://download.microsoft.com/download/6/f/5/6f5ce43a-e892-4fd1-b9a6-1a0cbb64e6e2/MSKLC.exe)
+
+Here is a link to download [.Net Framework 3.5](http://download.microsoft.com/download/6/0/f/60fc5854-3cb8-4892-b6db-bd4f42510f28/dotnetfx35.exe) needed to use MSKLC
 
 ## install
 clone the repo
 
 run the setup.exe as administrator
 
-set on your system preferences the new "italian custom" keyboard  as preferred keyboard
+set on your system preferences the new keyboard  as preferred keyboard
 
 
 
 # Layout italiano per programmatori, ma non solo, con tasti muti per l'inserimento di maiuscole accentate
 
 ## generalità
-Questo layout pensato per uso personale da un programmatore italiano, che talvolta deve scrivere in italiano, nasce per rendere disponibili i simboli accento grave (backtick) e tilde. A questi simboli fondamentali, accessibili tramite altgr + 0 per l'accento grave e altgr + ù per tilde ho voluto aggiungere la possibilità di generare le vocali accentate, anche maiuscole, e con entrambe le tipologie di accento con l'uso di un tasto muto raggiungibile col modificatore control. 
+Questo layout pensato per uso personale da un programmatore italiano, che talvolta deve scrivere in italiano, nasce per rendere disponibili i simboli accento grave (backtick) e tilde. A questi simboli fondamentali. 
 
-Come bonus ho aggiunto alcuni simboli di uso meno comune sotto il tasto alt-gr: «» sotto , e . ± sotto -, qualche lettera greca sotto le omologhe italiane (αβγδ). Potete vedere tutti i simboli presenti neglle immagini allegate
+Si vedano gli altri tasti dalle immagini allegate
+immagini allegate
 
-per inserire Á basta dunque premere CTRL + ' quindi inserre A, per inserire À occorre premere control + 0 quindi inserire A
+' (tasto muto) si esegue con altgr + maiusc è '
+` si esegue con altgr + ' (altgr + maiusc + ì per la versione "tasto muto")
+~ si esegue con altgr + -
+÷ si esegue con altgr + 7 (simbolo divisione)
+× si esegue con altgr + 8 (simbolo moltiplicazione)
+• si esegue con altgr + . 
+± si esegue con altgr + '
+∑ si esegue con altgr + s
+Ø si esegue con altgr + d
+
+
+À si esegue con altgr + maiusc + a
+È si esegue con altgr + maiusc + e
+Ì si esegue con altgr + maiusc + i
+Ò si esegue con altgr + maiusc + o
+Ù si esegue con altgr + maiusc + u
+
+< e > sono stati resi disponibili con altgr + z e altgr + x (utile su alcune tastiere in cui il tasto <> è stato rimosso)
+« e » sono stati resi disponibili con altgr + maiusc + z e altgr + maiusc + x
+
+∞ è reso disponibile con altgr + maiusc + 8
+≉  è reso disponibile con altgr + maiusc + 0 
+
+
 
 ## installazione
-Per l'installazione occorre clonare il repository e lanciare il file setup.exe con diritti di amministratore, quindi andare nelle preferenze di sistema, opzioni lingua e digitazione e selezionare il layout "italiano-custom"
+Per l'installazione occorre clonare il repository e lanciare il file setup.exe con diritti di amministratore, quindi andare nelle preferenze di sistema, opzioni lingua e digitazione e selezionare il layout appena installato (tilde apicetto).
